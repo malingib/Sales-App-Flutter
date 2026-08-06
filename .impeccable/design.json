@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-08-06T00:00:00.000Z",
+  "title": "Design System: MobiWave Sales OS",
+  "extensions": {
+    "colorMeta": {
+      "deep-navy-teal": {
+        "role": "primary",
+        "displayName": "Deep Navy Teal",
+        "canonical": "#0D3B4E",
+        "tonalRamp": ["#061E2B", "#0A2D3B", "#0D3B4E", "#1A5C74", "#2A7D9A", "#4A9DB8", "#7ABDD4", "#BADEE8"]
+      },
+      "warm-amber": {
+        "role": "secondary",
+        "displayName": "Warm Amber",
+        "canonical": "#F59E0B",
+        "tonalRamp": ["#7C4E06", "#B37308", "#F59E0B", "#FBBF24", "#FCD34D", "#FDE68A", "#FEF3C7", "#FFFBEB"]
+      },
+      "coral-alert": {
+        "role": "tertiary",
+        "displayName": "Coral Alert",
+        "canonical": "#EF4444",
+        "tonalRamp": ["#7F1D1D", "#B91C1C", "#EF4444", "#F87171", "#FCA5A5", "#FECACA", "#FEE2E2", "#FEF2F2"]
+      },
+      "clean-white": {
+        "role": "neutral",
+        "displayName": "Clean White",
+        "canonical": "#FFFFFF",
+        "tonalRamp": ["#F8FAFC", "#F1F5F9", "#E2E8F0", "#CBD5E1", "#94A3B8", "#64748B", "#475569", "#334155"]
+      }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "Hero metrics, commission totals, primary stats." },
+      "headline": { "displayName": "Headline", "purpose": "Section headers, screen titles." },
+      "title": { "displayName": "Title", "purpose": "Card titles, list item primary text." },
+      "body": { "displayName": "Body", "purpose": "Descriptions, supporting text, field notes." },
+      "label": { "displayName": "Label", "purpose": "Status badges, category tags, metadata." }
+    },
+    "shadows": [],
+    "motion": [
+      { "name": "ease-standard", "value": "cubic-bezier(0.4, 0, 0.2, 1)", "purpose": "Default easing for state transitions." }
+    ],
+    "breakpoints": [
+      { "name": "sm", "value": "640px" },
+      { "name": "md", "value": "768px" },
+      { "name": "lg", "value": "1024px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Primary action button for field interactions.",
+      "html": "<button class=\"ds-btn-primary\">SAVE SALE</button>",
+      "css": ".ds-btn-primary { background: #0D3B4E; color: #FFFFFF; padding: 12px 24px; border-radius: 9999px; font-weight: 500; font-size: 0.875rem; letter-spacing: 0.025em; border: none; cursor: pointer; transition: opacity 0.15s ease; min-height: 44px; } .ds-btn-primary:hover { opacity: 0.9; } .ds-btn-primary:focus-visible { outline: 2px solid #F59E0B; outline-offset: 2px; }"
+    },
+    {
+      "name": "Card",
+      "kind": "card",
+      "refersTo": "card",
+      "description": "Standard content container for data display.",
+      "html": "<div class=\"ds-card\"><div class=\"ds-card-content\">Content here</div></div>",
+      "css": ".ds-card { background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 8px; padding: 16px; } .ds-card-content { font-size: 0.875rem; line-height: 1.5; color: #334155; }"
+    },
+    {
+      "name": "Stat Card",
+      "kind": "card",
+      "refersTo": "stat-card",
+      "description": "Compact metric display for dashboard stats.",
+      "html": "<div class=\"ds-stat-card\"><span class=\"ds-stat-value\">$12,450</span><span class=\"ds-stat-label\">COMMISSIONS</span></div>",
+      "css": ".ds-stat-card { background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 8px; padding: 12px 16px; display: flex; flex-direction: column; gap: 4px; } .ds-stat-value { font-size: 1.5rem; font-weight: 700; color: #0D3B4E; } .ds-stat-label { font-size: 0.75rem; font-weight: 500; color: #64748B; letter-spacing: 0.05em; text-transform: uppercase; }"
+    },
+    {
+      "name": "List Item",
+      "kind": "custom",
+      "refersTo": "list-item",
+      "description": "Standard row for lead lists, transactions, and navigation.",
+      "html": "<div class=\"ds-list-item\"><span class=\"ds-list-icon\">📱</span><div class=\"ds-list-content\"><span class=\"ds-list-title\">iPhone 15 Pro</span><span class=\"ds-list-subtitle\">Samsung Distributors</span></div><span class=\"ds-list-trailing\">$899</span></div>",
+      "css": ".ds-list-item { display: flex; align-items: center; gap: 12px; padding: 12px 0; border-bottom: 1px solid #E2E8F0; min-height: 48px; } .ds-list-icon { font-size: 1.25rem; width: 24px; text-align: center; } .ds-list-content { flex: 1; display: flex; flex-direction: column; gap: 2px; min-width: 0; } .ds-list-title { font-size: 0.875rem; font-weight: 500; color: #334155; } .ds-list-subtitle { font-size: 0.75rem; color: #64748B; } .ds-list-trailing { font-size: 0.875rem; font-weight: 600; color: #0D3B4E; }"
+    },
+    {
+      "name": "Badge",
+      "kind": "chip",
+      "refersTo": "badge",
+      "description": "Status indicator for leads, commissions, and alerts.",
+      "html": "<span class=\"ds-badge ds-badge-success\">CLOSED</span>",
+      "css": ".ds-badge { display: inline-flex; align-items: center; padding: 4px 8px; border-radius: 4px; font-size: 0.6875rem; font-weight: 500; letter-spacing: 0.05em; text-transform: uppercase; } .ds-badge-success { background: #F0FDF4; color: #166534; border: 1px solid #BBF7D0; } .ds-badge-warning { background: #FFFBEB; color: #92400E; border: 1px solid #FDE68A; } .ds-badge-danger { background: #FEF2F2; color: #991B1B; border: 1px solid #FECACA; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Field Command Center",
+    "overview": "This is a design system built for field teams who need clarity and speed. Every interaction is optimized for one-handed mobile use in varying conditions — bright sunlight, cramped spaces, and intermittent connectivity. The aesthetic is professional without being sterile: deep navy teal anchors trust and authority, while white space keeps information scannable under pressure.",
+    "keyCharacteristics": [
+      "Mobile-first compact density with generous touch targets",
+      "Deep navy teal and white palette with strategic accent colors",
+      "Direct, scannable information hierarchy",
+      "Professional authority without visual clutter",
+      "Optimized for one-handed operation in the field"
+    ],
+    "rules": [
+      { "name": "The Outdoor Readability Rule", "body": "White backgrounds for outdoor readability in bright conditions.", "section": "colors" },
+      { "name": "The Touch Target Rule", "body": "Minimum 44px touch targets for field use.", "section": "components" },
+      { "name": "The Tonal Layer Rule", "body": "Depth conveyed through background color shifts rather than shadows.", "section": "elevation" }
+    ],
+    "dos": [
+      "Do use white backgrounds for outdoor readability in bright conditions",
+      "Do maintain minimum 44px touch targets for field use",
+      "Do use navy teal for primary actions and active states",
+      "Do keep information density compact but never cramped",
+      "Do use amber for commission and achievement highlights",
+      "Do use coral sparingly for urgent alerts only"
+    ],
+    "donts": [
+      "Don't use shadows for depth — rely on tonal layering",
+      "Don't clutter screens with decorative elements",
+      "Don't use small touch targets below 44px",
+      "Don't mix too many accent colors — keep hierarchy clear",
+      "Don't use light gray text on white backgrounds",
+      "Don't create visual noise that competes with data"
+    ]
+  }
+}
